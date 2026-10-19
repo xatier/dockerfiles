@@ -4,7 +4,7 @@
 
 ```text
 image: Debian 13 "Trixie" - Gen2
-size: Standard B1ls - 1 vcpu, 0.5 GiB memory (~$5/mo)
+size: Standard B2ats v2 - 2 vcpu, 1 GiB memory (~$10/mo)
 ```
 
 - login to Azure account

@@ -30,7 +30,7 @@ az vm create \
     --admin-username "$VM_USERNAME" \
     --authentication-type ssh \
     --image "$VM_IMAGE" \
-    --size Standard_B1ls \
+    --size Standard_B2ats_v2 \
     --storage-sku Standard_LRS \
     --public-ip-sku Standard
 
